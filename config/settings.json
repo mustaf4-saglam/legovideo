@@ -1,0 +1,75 @@
+{
+  "runtime_root": "./runtime",
+  "blender": {
+    "binary": "blender-5.3.1-linux-x64/blender",
+    "version": "5.3.1",
+    "python_version": "3.13.13",
+    "install_type": "official portable Linux x64 archive"
+  },
+  "ldraw": {
+    "library_path": "ldraw/ldraw",
+    "release": "2026-11",
+    "archive": "downloads/complete.zip",
+    "source": "https://library.ldraw.org/library/updates/complete.zip"
+  },
+  "importer": {
+    "name": "ldr_tools_blender",
+    "version": "0.5.3",
+    "addon_root": "addons",
+    "source": "https://github.com/ScanMountGoat/ldr_tools_blender/releases/tag/0.5.3",
+    "instance_type": "LinkedDuplicates",
+    "primitive_resolution": "Normal",
+    "stud_type": "Normal",
+    "add_gap_between_parts": false,
+    "scene_scale": 0.01
+  },
+  "leocad": {
+    "binary": "downloads/LeoCAD-Linux-26.09-x86_64.AppImage",
+    "version": "26.09"
+  },
+  "ffmpeg": {
+    "binary": "/usr/bin/ffmpeg",
+    "probe": "/usr/bin/ffprobe",
+    "version": "9.0.3"
+  },
+  "speech": {
+    "library": "libespeak-ng.so.1",
+    "voice": "tr",
+    "rate": 170,
+    "pitch": 52
+  },
+  "render": {
+    "engine": "CYCLES",
+    "device_default": "CPU",
+    "max_threads": 4,
+    "gpu_backends_detected": ["OPTIX", "CUDA"],
+    "preview": {
+      "resolution": [640, 360],
+      "resolution_percentage": 50,
+      "samples": 8,
+      "denoise": true
+    },
+    "character": {
+      "resolution": [640, 360],
+      "resolution_percentage": 100,
+      "samples": 12,
+      "denoise": true
+    },
+    "final": {
+      "resolution": [1920, 1080],
+      "resolution_percentage": 100,
+      "samples": 64,
+      "denoise": true
+    },
+    "video": {
+      "container": "MPEG-4",
+      "video_codec": "H.264",
+      "fps": 24
+    }
+  },
+  "paths": {
+    "output": "../output",
+    "character": "../assets/characters/studio_figure.ldr",
+    "test_model": "../tests/fixtures/technical_brick.ldr"
+  }
+}

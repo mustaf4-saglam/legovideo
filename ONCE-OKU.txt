@@ -1,0 +1,28 @@
+80 BİNDE DEVR-İ ÂLEM PARKI · KONYA
+
+1. ZIP dosyasını tamamen çıkar.
+2. BASLA.html dosyasını Chrome, Edge, Firefox veya Safari ile aç.
+3. Bir isim seç. Modeli sürükleyerek döndür. Aksesuarlar düğmesiyle eşyalarına bak.
+4. GLB indir ile renkli modeli kaydet. Sitede hesap açman veya dosya yüklemen gerekmez.
+
+Tarayıcıda 3B görüntü yoksa dosyalar assets/park/models klasöründe.
+Kadro.glb beşini birlikte, Aksesuarlar.glb on eşyayı birlikte içerir.
+Tek karakter için kendi adını taşıyan GLB'yi kullan. Ayça'nın dosyası Ayca.glb.
+Bas.glb, hareketli yüzün boş kafa parçasıdır.
+
+BLENDER'DA HAREKET VERMEK İÇİN
+
+Bilgisayarında Blender 5 kuruluysa:
+  Windows: Blender-Windows.cmd
+  macOS veya Linux: Blender-Mac-Linux.command
+
+Başlatıcıyı çift tıkla. Arka planda Hazir klasörü hazırlanır ve Kadro.blend açılır.
+Herhangi bir indirme veya eklenti kurulumu yapmaz. Video çekmez.
+Hazir zaten varsa içindeki Kadro.blend açılır. Dosyaların üzerine yazılmaz.
+Kişisel düzenlemelerin için Farklı Kaydet'i kullan. Ayrıntılar: BLENDER.txt.
+Sistemin betik çalıştırmayı engelliyorsa güvenlik ayarlarını değiştirme.
+GLB modelini Blender'da File → Import → glTF 2.0 ile de açabilirsin.
+
+GLB'deki yüzler sabittir. Blender başlatıcısı bunları hareketli yüzlerle değiştirir.
+Eşyalar ayrı seçilebilir; karakterin eline otomatik olarak bağlanmaz.
+Kaynak ve lisans bilgilerini modellerle birlikte sakla: assets/park/models/KAYNAKLAR.txt

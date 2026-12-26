@@ -1,0 +1,20 @@
+80 BİNDE DEVR-İ ÂLEM PARKI • KONYA
+
+Kadro.blend       Beş karakter birlikte, hareketsiz başlangıç pozu.
+TekTek/           Yalnız istediğin karakteri aç. Ayça'nın dosya adı Ayca.
+Prova.blend       Açıp Boşluk'a bas. 2 saniyelik sessiz hareket provası.
+Aksesuarlar.blend Her karakter için iki ayrı eşya. Toplam on nesne.
+
+Yeni çekim için önce Dosya → Farklı Kaydet ile bir kopya oluştur.
+Kameradan çıkmak için sayısal tuş takımında 0'a bas.
+
+Bir karakteri başka bir filme almak için o filmi aç:
+File → Append → Kadro.blend → Collection → karakterin adı.
+Tüm karakteri taşımak için sağdaki listeden aynı adlı iskeleti seçip G'ye bas.
+Kemikler için sağ üstte Overlays'i aç, iskeleti seç ve Pose Mode'a geç.
+Yüz için örneğin Zeynep.Face → Object Data Properties → Shape Keys.
+Göz kırpma: Blink. Gülümseme: Smile. Konuşma: Mouth ile başlayan dört şekil.
+Eşyalar için File → Append → Aksesuarlar.blend → Object yolunu kullan.
+
+Görüntüdeki saç, kıyafet ve eşyalar çizimdeki tasarımların LDraw uyarlamalarıdır.
+Kaynak ve lisans bilgisini KAYNAKLAR.txt içinde ve Blender metinlerinde bulabilirsin.

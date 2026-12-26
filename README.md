@@ -1,93 +1,49 @@
-# AI LEGO Animation Studio — Environment
+# 80 Binde Devr-i Âlem Parkı · Film karakterleri
 
-Blender Python API ile LDraw modellerini yüklemek, sahneyi yönetmek ve render almak için üretim altyapısı. Örnek çıktı, resmî `3001.dat` parçasıyla yapılan teknik bir dönüş testidir. Senaryo ve LLM entegrasyonu kapsam dışıdır.
+Konya’daki park için verilen model sayfasından uyarlanan beş karakter ve on aksesuar. Bu dalın adı `film/80-binde-devri-alem`.
 
-[Test videosu](output/videos/technical_smoke_test.mp4) · [Test ölçümleri](output/videos/technical_smoke_test.json) · [Kurulum raporu](docs/SETUP_REPORT.md) · [Sahne API’si](docs/SCENE_CONTROL_API.md)
+## Arkadaşına ne göndermeli?
 
-## Hızlı başlatma
+- **Sadece bakmak ve model indirmek için:** `teslim/BASLA.html`. Dosya doğrudan tarayıcıda açılır. Sağ ve sol oklarla ya da sürükleyerek döndür, ismini seç, **GLB indir** ile modeli al. Dosya çevrimdışı çalışacak şekilde tüm modelleri içerir. 3B görünüm WebGL 2 gerektirir.
+- **Blender’da çalışmak için:** `teslim/Park-Karakterleri.zip`. Tümünü çıkarıp [ONCE-OKU.txt](ONCE-OKU.txt) ile başla. Windows için `Blender-Windows.cmd`, macOS ve Linux için `Blender-Mac-Linux.command` var. Başlatıcı kurulu Blender 5 ile `Hazir/` altında düzenlenebilir sahneler oluşturur. İlk açılışta ayrı bir işlem kullanır. Sonraki açılışlarda kaydedilen `Kadro.blend` dosyasını açar.
+- **GitHub Actions çıktısı varsa:** `Park-Blender` arşivini indirip çıkarmak yeterli. İçindeki `Kadro.blend` doğrudan açılır. [Blender’da karakteri filme alma](BLENDER.txt).
 
-Proje dizininden:
+`teslim/` ve `Hazir/` üretilen yerel klasörlerdir. Git’ten alınmış temiz bir kopyada HTML ve ZIP için `python3 tools/delivery.py` kullanılabilir. Bu komut mevcut modelleri paketler. Render almaz.
 
-```bash
-python3 run_tests.py control formats leocad render
-python3 run_tests.py smoke
-```
+## Modeller
 
-`run_tests.py` her testi ayrı bir Blender sürecinde, boş bir test sahnesinde çalıştırır. Betik hatasında sıfırdan farklı çıkış koduyla durur. Komutlara bir veya daha fazla test adı verilebilir:
+[Toplu kadro](assets/park/models/Kadro.glb) · [Aksesuarlar](assets/park/models/Aksesuarlar.glb) · [LeoCAD / LDraw kaynakları](assets/park/ldraw/)
 
-| Test | Neyi denetler? |
-|---|---|
-| `control` | Nesneler, parent ilişkileri, kamera, ışık, keyframe ekleme/silme, ara kareler ve hatalı girdiler |
-| `formats` | `.ldr`, alt modelli `.mpd`, `.dat` ve sentetik `.io` kapsayıcısı; renk, boyut, mesh paylaşımı, Geometry Nodes, eksik önbellek, farklı ölçekler ve shape key |
-| `leocad` | LeoCAD’in ürettiği yeni OBJ/MTL dosyalarını Blender’da açar ve doğrudan LDraw aktarımıyla karşılaştırır. LeoCAD için grafik oturumu gerekir. |
-| `render` | Önizleme ve final ayarları, taklit edilen GPU hatasından sonra CPU ile render, kare sayısı, ses akışı ve hatada önceki çıktının korunması |
-| `smoke` | 72 karede açı, kadraj ve zemin teması; Cycles CPU ile sessiz 320×180, 24 fps MP4; FFprobe ve FFmpeg ile doğrulama |
-| `gpu` | İsteğe bağlı `python3 run_tests.py gpu`: tek kare Cycles GPU testi. CPU’ya dönülürse GPU testi başarısız sayılır. |
+| Model | Görünüm | Ayrı eşyalar |
+|---|---|---|
+| [Cansu](assets/park/models/Cansu.glb), 17 | Kahverengi at kuyruğu, gözlük, zeytin yeşili ceket, bej pantolon, sırt çantası | Dürbün, park planı |
+| [Ayça](assets/park/models/Ayca.glb), 17 | At kuyruğu, kırmızı şapka ve ceket, lacivert pantolon | Telefon, patlamış mısır |
+| [Zeynep](assets/park/models/Zeynep.glb), 17 | Koyu örgülü saç, sarı ceket, boyunda fotoğraf makinesi | Fotoğraf makinesi, büyüteç |
+| [Defne](assets/park/models/Defne.glb), 16 | Kıvırcık kahverengi saç, mavi yelek, gri kollar | El feneri, katlı harita |
+| [Melisa](assets/park/models/Melisa.glb), 17 | Dalgalı sarı saç, saç üstünde gözlük, pembe ceket, açık mavi pantolon ve çanta | El çantası, selfie çubuğu |
 
-`smoke` başarılı olduğunda `output/videos/technical_smoke_test.mp4` ve yanındaki JSON yenilenir. Çıktı doğrulanmadan mevcut MP4 değiştirilmez. `gpu` testi [önizleme karesini](output/previews/gpu_probe.png) yalnızca GPU’da render tamamlanırsa yeniler.
+GLB dosyalarında baskılı yüzler ve eklem merkezlerine yerleştirilmiş ayrı parçalar bulunur. Blender betiği baskılı başı `3626c.dat` geometrisiyle değiştirir, eğrisel yüzü, dokuz kemikli iskeleti ve sekiz yüz kontrolünü ekler. Çizime en yakın mevcut saç ve baskılar seçildi. Bazı aksesuarlar ölçeklendi veya birkaç parçadan birleştirildi. Saçın omuzlara, gözlüğün saça ve çantanın ele göre duruşunu özellikle hareketli çekimlerde kontrol edin.
 
-## Araç yolları
+## Blender ve otomasyon
 
-[config/settings.json](config/settings.json) içindeki `runtime_root` bu makinede `/run/media/mustafa/Yerel Disk/lego-animation-studio-runtime` dizinidir. Blender, LeoCAD, eklenti ve parça kütüphanesinin göreli yolları bu dizinden çözülür. Veri bölümü yeniden başlatma sonrası bağlı değilse dosya yöneticisinden **Yerel Disk** bölümünü açın. Testler disk bağlamaz veya sistem ayarlarını değiştirmez.
+`park_blender.py` tek tek beş karakter, toplu kadro, aksesuarlar ve 48 karelik sessiz `Prova.blend` oluşturmak üzere hazırlanmıştır. Önceden var olan `Hazir/` klasörünün üzerine yazmaz. Başlatıcıların harici LDraw eklentisine, Python kurulumuna veya internete ihtiyacı yoktur. Ana stüdyonun diğer araçları için `LEGO_STUDIO_RUNTIME` yolunu tanımlayabilirsiniz.
 
-Araçlar taşınırsa `runtime_root` değerini güncelleyin veya yalnızca ilgili oturum için `LEGO_STUDIO_RUNTIME` değişkenini tanımlayın. Ortam değişkeni önceliklidir. FFmpeg ve FFprobe sistemdeki çalıştırılabilir dosyaları kullanır.
-
-## Seçilen teknoloji zinciri
-
-- **Blender 5.3.1** — resmi Linux x64 taşınabilir sürüm; Python API 5.3.1, Blender içindeki Python 3.13.13.
-- **ldr_tools_blender 0.5.3** — LDraw/Studio içe aktarma eklentisi. `.ldr`, `.mpd`, `.dat` ve `.io` desteği. BrickLink Studio’da kaydedilmiş gerçek bir `.io` örneği henüz denenmedi.
-- **LDraw resmi kütüphanesi 2026-11** — Blender ve LeoCAD tarafından ortak kullanılır.
-- **LeoCAD 26.09** — LDraw/MPD modelleme ve OBJ/MTL aktarımı.
-- **FFmpeg 9.0.3** — H.264 MP4 çıktısını doğrulamak için.
-- **Git 2.56.1** — proje deposu.
-
-Blender’ın EEVEE yolunda sürücü çökmesi gözlendi. Varsayılan motor Cycles, varsayılan aygıt CPU’dur. Önizleme ve final çözünürlüğü, örnek sayısı ve gürültü giderme ayarları `config/settings.json` içindedir.
-
-## Sahne kontrol API’si
-
-Blender içinden proje kökünü `sys.path` içine ekleyip yüksek seviyeli fonksiyonları içe aktarın:
+Proje kökü Blender’ın Python arama yoluna eklendikten sonra, boş bir sahnede:
 
 ```python
-import sys
-sys.path.insert(0, "/home/mustafa/lego-animation-studio")
-from scripts.ai_scene_api import load_lego_model, move_object
-from scripts.settings import TEST_MODEL
+from scripts.ai_scene_api import create_park_character, play_motion, set_animation_duration
 
-objects = load_lego_model(TEST_MODEL)
-root, = [obj for obj in objects if obj.parent is None]
-move_object(root.name, (0, 0, 0.24))
+set_animation_duration(2, fps=24)
+ayca = create_park_character("Ayça")
+play_motion(ayca.name, "wave", start_frame=1, end_frame=48)
 ```
 
-Nesneler aktif sahnede isimle aranır. LDraw hiyerarşisini korumak için modelin tamamını kök nesne üzerinden taşıyın. Döndürme için örnek testteki gibi bir üst pivot kullanmak, içe aktarıcının eksen dönüşümünü korur.
+Genel [hareket ve ses kontrolleri](docs/CHARACTER.md) ile [sahne API’si](docs/SCENE_CONTROL_API.md) aynı iskeleti kullanır. Temel stüdyodaki Deniz modeli `create_character()` ile ayrı tutulur.
 
-## Mevcut videoyu tekrar render almadan kontrol etme
+[GitHub Actions iş akışı](.github/workflows/park.yml) bu film dalı GitHub’a gönderilirse GitHub’ın Ubuntu makinesinde çalışacak şekilde tanımlıdır. Blender arşivini SHA-256 ile denetler, sahneleri oluşturur, [dosyaları yeniden açar](tests/park_test.py), pozları kontrol eder ve CPU ile PNG ile iki saniyelik sessiz MP4 üretir. Başarılı çalışmanın `Park-Blender` çıktısı yedi gün saklanır. Depo görünürlüğü ve Actions kullanım kotası paylaşım öncesinde dikkate alınmalıdır.
 
-```bash
-# MP4 codec, kare sayısı, çözünürlük ve süresini incele
-ffprobe -v error -show_streams -show_format output/videos/technical_smoke_test.mp4
+## Model düzenleme ve lisans
 
-# Dosyanın tamamını decode ederek bozuk kareleri yakala
-ffmpeg -v error -xerror -i output/videos/technical_smoke_test.mp4 -f null -
-```
+`assets/park/ldraw/` altındaki `.ldr` kaynaklarını bir arada tutun. `0 // @` açıklamaları kemik ve parça adlarını belirtir. Kostümü değiştirirken `scripts/park_cast.py` içindeki karşılıklarını da güncelleyin. Yeniden paketleme için `python3 tools/pack_models.py /ldraw/kitapliginin/koku` ve ardından `python3 tools/delivery.py` kullanılır. Paketleyici bu model sayfalarının kullandığı üçgen ve dörtgenleri işler. Genel model içe aktarma için stüdyonun `ldr_tools_blender` yolu korunmuştur.
 
-Kurulum, kaynaklar, lisanslar, test sonuçları ve bilinen kısıtlar [`docs/SETUP_REPORT.md`](docs/SETUP_REPORT.md) içindedir.
-
-## Proje yapısı
-
-```text
-assets/{characters,environments,props,ldraw,materials,audio}/
-scenes/{templates,projects}/
-scripts/{scene_manager,character_controller,animation_controller,camera_controller,
-         lighting_controller,asset_manager,render_manager,ai_scene_api,settings}.py
-config/settings.json
-output/{previews,frames,videos}/
-tests/{fixtures,technical_smoke_test.py,import_formats_test.py,control_api_test.py,
-       leocad_test.py,render_output_test.py,gpu_render_probe.py}
-run_tests.py
-docs/{SETUP_REPORT.md,SCENE_CONTROL_API.md}
-```
-
-## Lisans ve marka notu
-
-LDraw parça dosyaları tek tek yazar teliflidir; resmi kütüphane CC BY 4.0 ve bazı eski parçalar için CC BY 2.0/4.0 koşullarıyla gelir. Paylaşılan türev geometri/model verisinde yazarı, kaynak URL’sini ve lisansı belirtin; değişiklik yaptıysanız bunu açıklayın. LEGO® ve LDraw™ marka hakları ilgili sahiplerindedir; bu proje LEGO Group tarafından desteklenmez veya onaylanmaz. Ayrıntılar ve bağlantılar kurulum raporunda verilmiştir.
-# legovideo
+[LDraw 2026-11 kaynakları, yazarlar ve lisanslar](assets/park/models/KAYNAKLAR.txt) modellerle birlikte paylaşılmalıdır. LEGO® ve LDraw™ ilgili sahiplerinin markalarıdır. Proje bağımsızdır.

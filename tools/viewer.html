@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>80 Binde Devr-i Âlem Parkı · Karakterler</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ee;color:#162f3f;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1180px,94%);margin:0 auto;padding:26px 0}
+header,nav,footer,.bar,.options,.tabs,.tools,.switch{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header,footer,.bar,nav{justify-content:space-between}
+header{border-bottom:1px solid #b0bec2;padding-bottom:20px}
+header b,.index{letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:800}
+.brand{display:flex;align-items:center;gap:14px}
+.mark{width:50px;height:50px;border-radius:50%;color:#183a4b;display:grid;place-items:center;
+ background:#ffc555;font-size:23px;font-weight:900;box-shadow:inset 0 -4px #e6a334;letter-spacing:-2px}
+h1,h2,p{margin:0}h1{font-size:clamp(18px,3vw,28px);line-height:1.18;letter-spacing:-.8px}
+h2{font-size:clamp(24px,4vw,36px);letter-spacing:-1px}
+button,a{font:inherit;font-weight:650;cursor:pointer;text-decoration:none;transition:background-color .14s}
+button{border:1px solid #c7d1d1;color:inherit;background:#fffefa;border-radius:22px;font-size:14px;padding:9px 15px}
+button:hover{background:#e6ece9}button[aria-pressed=true],a.save{background:#163c4b;color:white;border-color:#163c4b}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #e69924;outline-offset:3px}
+.dot{display:inline-block;margin-right:8px;width:10px;height:10px;border-radius:50%;background:var(--actor);border:1px solid #0001}
+nav{padding:18px 0}.switch{background:#e5eae7;border-radius:24px;padding:4px;gap:2px}
+.switch button:not([aria-pressed=true]){border-color:transparent;background:transparent}
+.room{position:relative;border:1px solid #b9ced1;border-radius:22px;overflow:hidden;background:
+ linear-gradient(#6991a011 1px,transparent 1px),linear-gradient(90deg,#6991a011 1px,transparent 1px),
+ radial-gradient(ellipse at 50% 40%,#f9fcfb 0,#e5f0f2 67%,#d4e5e8);background-size:36px 36px,36px 36px,100% 100%}
+.bar{padding:14px 20px;gap:12px}
+.room .bar:first-child{position:relative;z-index:1}
+.index{font-size:11px;color:#486a78}
+canvas{display:block;width:100%;height:clamp(280px,47vh,560px);cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.hint,footer p{color:#46606c;font-size:14px}
+.tools button{padding:7px 15px;font-size:13px}
+.tools button[aria-label]{font-size:20px;line-height:1.1;min-width:40px}
+.save{padding:12px 20px;border-radius:12px;display:inline-flex;gap:12px;align-items:center;font-size:15px}
+.save:hover{background:#275f6b}
+footer{padding:22px 0 18px;gap:16px}
+.fine{border-top:1px solid #c7d1d1;color:#526875;font-size:13px;padding:14px 0}
+.fine a{color:inherit;text-decoration:underline}
+#error{padding:40px 24px;text-align:center;font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:800px){main{padding-top:14px}header b{font-size:10px}header>.index{display:none}
+.mark{width:40px;height:40px;font-size:19px}.brand{gap:10px}nav{gap:14px}.tabs{gap:5px}
+button{padding:8px 11px;font-size:13px}.bar{padding:12px}.tools{gap:4px}.tools button{padding:6px 11px}
+canvas{height:clamp(232px,38vh,410px)}.hint{font-size:12px}.save{width:100%;justify-content:center}}
+</style>
+<main>
+  <header>
+    <div class="brand"><span class="mark" aria-hidden="true">80</span>
+      <div><b>Konya · Model arşivi</b><h1>80 Binde Devr-i Âlem Parkı</h1></div>
+    </div>
+    <span class="index">05 Karakter　/　10 Aksesuar</span>
+  </header>
+  <nav aria-label="Model seçimi">
+    <div class="tabs" id="actors"></div>
+    <div class="switch">
+      <button id="body" aria-pressed="true">Karakterler</button>
+      <button id="props" aria-pressed="false">Aksesuarlar</button>
+    </div>
+  </nav>
+  <section class="room" aria-label="3B görünüm">
+    <div class="bar"><span class="index" id="counter"></span>
+      <div class="tools">
+        <button data-angle="0">Ön</button><button data-angle="90">Yan</button>
+        <button data-angle="180">Arka</button><button id="reset">Sıfırla</button>
+      </div>
+    </div>
+    <canvas tabindex="0" aria-label="Modeli döndürmek için sürükleyin veya yön tuşlarını kullanın."></canvas>
+    <p id="error" hidden>Tarayıcı 3B görünümü açamadı. Aşağıdan GLB dosyasını kaydedip Blender’da File → Import → glTF 2.0 ile açabilirsin.</p>
+    <div class="bar">
+      <span class="hint">Döndürmek için sürükle · Yaklaşmak için +</span>
+      <div class="tools"><button id="minus" aria-label="Uzaklaş">−</button><button id="plus" aria-label="Yaklaş">+</button></div>
+    </div>
+  </section>
+  <footer>
+    <div aria-live="polite"><h2 id="name"></h2><p id="desc"></p></div>
+    <a class="save" id="download" href="#" download>GLB indir ↓</a>
+  </footer>
+  <div class="fine">GLB dosyaları renkli, sabit pozlu 3B modellerdir. İskelet ve hareketler için ZIP paketindeki Blender başlatıcısını kullan.
+    <a href="#" id="credit" download="KAYNAKLAR.txt">LDraw kaynakları ve lisanslar</a>
+  </div>
+  <noscript>Bu görünüm JavaScript gerektirir. ZIP'teki assets/park/models klasöründen GLB dosyalarını da açabilirsin.</noscript>
+</main>
+<script>
+"use strict";
+const files = /*EMBEDDED_FILES*/{};
+const cast = [
+  ["Kadro","Tümü","#224c58","Cansu, Ayça, Zeynep, Defne ve Melisa","Soldan sağa, her karakterin iki eşyası var."],
+  ["Cansu","Cansu","#758344","17 yaşında · Grubun lideri. Olgun, analitik ve dikkatli.","Dürbün ve park planı"],
+  ["Ayca","Ayça","#d42b28","17 yaşında · Şakacı, rahat ve cesur.","Telefon ve patlamış mısır"],
+  ["Zeynep","Zeynep","#e8ac1a","17 yaşında · Meraklı, araştırmacı ve gözlemci.","Fotoğraf makinesi ve büyüteç"],
+  ["Defne","Defne","#2874be","16 yaşında · Temkinli, endişeli ve sadık.","El feneri ve katlı harita"],
+  ["Melisa","Melisa","#de6195","17 yaşında · Tarzına düşkün, neşeli ve özgüvenli.","El çantası ve selfie çubuğu"]
+];
+const $=id=>document.getElementById(id), canvas=document.querySelector("canvas");
+let actor=innerWidth<620?1:0, props=false, yaw=0, pitch=0.06, zoom=1, drag=null, link;
+const gl=canvas.getContext("webgl2",{antialias:true,alpha:true});
+const cache=new Map();
+function bytes(name) {
+  const s=atob(files[name]), a=new Uint8Array(s.length);
+  for(let i=0;i<s.length;i++) a[i]=s.charCodeAt(i);
+  return a;
+}
+function program() {
+  const p=gl.createProgram();
+  function attach(type,code){
+    const shader=gl.createShader(type);
+    gl.shaderSource(shader,code);gl.compileShader(shader);
+    if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(shader));
+    gl.attachShader(p,shader);
+  }
+  attach(gl.VERTEX_SHADER,`#version 300 es
+  layout(location=0) in vec3 pos;
+  layout(location=1) in vec3 normal;
+  uniform vec3 offset,anchor;
+  uniform vec2 angle,scale;
+  out vec3 n;
+  vec3 turn(vec3 v){
+    vec2 c=cos(angle),s=sin(angle);
+    float z=-s.x*v.x+c.x*v.z;
+    return vec3(c.x*v.x+s.x*v.z,c.y*v.y-s.y*z,s.y*v.y+c.y*z);
+  }
+  void main(){
+    vec3 q=turn(pos+offset)+anchor;
+    gl_Position=vec4(q.xy*scale,-q.z*0.15,1.0);
+    n=turn(normal);
+  }`);
+  attach(gl.FRAGMENT_SHADER,`#version 300 es
+  precision highp float;
+  in vec3 n;
+  uniform vec4 paint;
+  out vec4 frag;
+  void main(){
+    vec3 N=normalize(n);
+    if(!gl_FrontFacing) N=-N;
+    vec3 light=normalize(vec3(-0.55,0.85,0.8));
+    float key=max(dot(N,light),0.0);
+    float rim=max(dot(N,normalize(vec3(0.9,0.7,-0.2))),0.0);
+    float gloss=pow(max(dot(N,normalize(light+vec3(0.,0.,1.))),0.0),52.0);
+    vec3 color=paint.rgb*(0.38+0.73*key+0.28*rim+0.095*N.y)+vec3(0.24*gloss);
+    frag=vec4(pow(max(color,vec3(0.0)),vec3(0.45455)),paint.a);
+  }`);
+  gl.linkProgram(p);
+  if(!gl.getProgramParameter(p,gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(p));
+  gl.useProgram(p);gl.enable(gl.DEPTH_TEST);
+  gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+  return Object.fromEntries(["offset","anchor","angle","scale","paint"].map(k=>[k,gl.getUniformLocation(p,k)]));
+}
+// These local GLBs use translations and packed float/uint32 buffers only.
+function model(file) {
+  if(cache.has(file))return cache.get(file);
+  const a=bytes(file), view=new DataView(a.buffer), size=view.getUint32(12,true);
+  const doc=JSON.parse(new TextDecoder().decode(a.subarray(20,20+size)));
+  const parts=[], data=28+size;
+  function bind(index,slot){
+    const acc=doc.accessors[index], bv=doc.bufferViews[acc.bufferView];
+    const start=data+bv.byteOffset, target=slot<0?gl.ELEMENT_ARRAY_BUFFER:gl.ARRAY_BUFFER;
+    gl.bindBuffer(target,gl.createBuffer());
+    gl.bufferData(target,a.subarray(start,start+bv.byteLength),gl.STATIC_DRAW);
+    if(slot>=0){gl.enableVertexAttribArray(slot);gl.vertexAttribPointer(slot,3,gl.FLOAT,false,0,0)}
+    return acc;
+  }
+  function visit(index,base,anchor){
+    const node=doc.nodes[index], t=base.map((x,i)=>x+node.translation[i]);
+    if(node.mesh!==undefined)for(const prim of doc.meshes[node.mesh].primitives){
+      const vao=gl.createVertexArray();gl.bindVertexArray(vao);
+      const pos=bind(prim.attributes.POSITION,0);
+      bind(prim.attributes.NORMAL,1);
+      const count=bind(prim.indices,-1).count;
+      const color=doc.materials[prim.material].pbrMetallicRoughness.baseColorFactor;
+      parts.push({vao,count,color,t,anchor,owner:node.name.split(".")[0],lo:pos.min,hi:pos.max});
+    }
+    for(const child of node.children||[])visit(child,t,anchor);
+  }
+  for(const root of doc.scenes[0].nodes)visit(root,[0,0,0],doc.nodes[root].translation);
+  parts.sort((a,b)=>b.color[3]-a.color[3]);
+  cache.set(file,parts);return parts;
+}
+let loc,visible=[],center,width,height;
+function draw(){
+  if(!loc || !visible.length)return;
+  const ratio=Math.min(devicePixelRatio||1,2);
+  const w=Math.round(canvas.clientWidth*ratio),h=Math.round(canvas.clientHeight*ratio);
+  if(!w||!h)return;
+  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+  gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  const scale=1.84*zoom/Math.max(height,width*h/w);
+  gl.uniform2f(loc.scale,scale*h/w,scale);gl.uniform2f(loc.angle,yaw,pitch);
+  for(const part of visible){
+    gl.depthMask(part.color[3]===1);
+    // Turn each character in place so the side view still shows all five.
+    const shift=part.anchor[0]-center[0];
+    gl.uniform3f(loc.anchor,shift,0,0);
+    gl.uniform3f(loc.offset,part.t[0]-part.anchor[0],part.t[1]-center[1],part.t[2]-center[2]);
+    gl.uniform4fv(loc.paint,part.color);
+    gl.bindVertexArray(part.vao);gl.drawElements(gl.TRIANGLES,part.count,gl.UNSIGNED_INT,0);
+  }
+  gl.depthMask(true);
+}
+function focus(){
+  visible=model(props?"Aksesuarlar.glb":"Kadro.glb").filter(p=>!actor||p.owner===cast[actor][0]);
+  const lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+  for(const p of visible)for(let i=0;i<3;i++){
+    lo[i]=Math.min(lo[i],p.lo[i]+p.t[i]);hi[i]=Math.max(hi[i],p.hi[i]+p.t[i]);
+  }
+  center=lo.map((v,i)=>(v+hi[i])/2);
+  width=Math.hypot(hi[0]-lo[0],hi[2]-lo[2]);height=(hi[1]-lo[1])*1.03;
+  reset();
+}
+function reset(){yaw=0;pitch=0.06;zoom=1;draw()}
+function select(index,showProps){
+  actor=index;props=showProps;
+  const [stem,name,,info,things]=cast[index];
+  Array.from($("actors").children).forEach((b,i)=>b.setAttribute("aria-pressed",i===actor));
+  $("props").setAttribute("aria-pressed",props);$("body").setAttribute("aria-pressed",!props);
+  $("counter").textContent=(actor?`0${actor} / 05  ·  ${name}`:"Kadro")+"  /  3B";
+  $("name").textContent=actor?name+(props?" · Eşyalar":""):(props?"Aksesuarlar":"Park ekibi");
+  $("desc").textContent=props?things:info;
+  const file=props?"Aksesuarlar.glb":stem+".glb";
+  if(link)URL.revokeObjectURL(link);
+  link=URL.createObjectURL(new Blob([bytes(file)],{type:"model/gltf-binary"}));
+  $("download").href=link;$("download").download=file;
+  $("download").textContent=(props?"10 aksesuar":actor?name:"Tüm kadro")+" · GLB indir ↓";
+  try{
+    if(!gl)throw Error("WebGL 2");
+    if(!loc)loc=program();
+    focus();
+  }catch(err){canvas.hidden=true;$("error").hidden=false;console.error(err)}
+}
+cast.forEach((entry,i)=>{
+  const b=document.createElement("button");
+  b.innerHTML=`<span class="dot" style="--actor:${entry[2]}"></span>${entry[1]}`;
+  b.onclick=()=>select(i,props);$("actors").append(b);
+});
+$("body").onclick=()=>select(actor,false);$("props").onclick=()=>select(actor,true);
+$("credit").href=URL.createObjectURL(new Blob([bytes("KAYNAKLAR.txt")],{type:"text/plain;charset=utf-8"}));
+document.querySelectorAll("[data-angle]").forEach(b=>b.onclick=()=>{yaw=Number(b.dataset.angle)*Math.PI/180;pitch=0;draw()});
+$("reset").onclick=reset;
+function magnify(step){zoom=Math.min(3,Math.max(0.55,zoom*step));draw()}
+$("plus").onclick=()=>magnify(1.2);$("minus").onclick=()=>magnify(1/1.2);
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]};
+canvas.onpointermove=e=>{
+  if(!drag)return;
+  yaw=drag[2]+(e.clientX-drag[0])*0.012;
+  pitch=Math.max(-1.2,Math.min(1.2,drag[3]+(e.clientY-drag[1])*0.008));draw();
+};
+canvas.onlostpointercapture=()=>{drag=null};
+canvas.onkeydown=e=>{
+  if(!e.key.startsWith("Arrow"))return;
+  e.preventDefault();
+  yaw+=e.key==="ArrowLeft"?-0.2:e.key==="ArrowRight"?0.2:0;
+  pitch+=e.key==="ArrowUp"?-0.12:e.key==="ArrowDown"?0.12:0;draw();
+};
+window.addEventListener("resize",draw);
+select(actor,false);
+</script>
+</html>

@@ -1,0 +1,8 @@
+0 80 Binde Devr-i Alem Parki - Konya
+0 Name: Kadro.ldr
+0 // The five submodels share a flat floor. Forward is -Z in LDraw.
+1 16 -168 0 0 1 0 0 0 1 0 0 0 1 Cansu.ldr
+1 16 -84 0 0 1 0 0 0 1 0 0 0 1 Ayca.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Zeynep.ldr
+1 16 84 0 0 1 0 0 0 1 0 0 0 1 Defne.ldr
+1 16 168 0 0 1 0 0 0 1 0 0 0 1 Melisa.ldr

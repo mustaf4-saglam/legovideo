@@ -1,0 +1,6 @@
+# The Park ZIP uses the bundled glTF importer in Blender 5. No pip install is needed.
+# The following dependencies only apply to the optional original studio tools:
+# bpy and Python 3.13 are bundled with the selected Blender 5.3.1 runtime.
+# LDraw import requires the separately installed ldr_tools_blender 0.5.3 add-on.
+# External executables: ffprobe (MP4), ffmpeg (full decode), LeoCAD (transfer test).
+# Offline speech synthesis: libespeak-ng.so.1 and its Turkish voice data (system library).

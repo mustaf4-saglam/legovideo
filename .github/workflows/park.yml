@@ -1,0 +1,41 @@
+name: Park karakterleri
+
+on:
+  push:
+    branches: [film/80-binde-devri-alem]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  karakterler:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Taşınabilir Blender 5.3.1
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 --output blender.tar.xz https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+          echo '32949925325bb85ee4273ea4c05841aa7abad81c5549c1543409f6824bc182fe  blender.tar.xz' | sha256sum -c -
+          mkdir blender
+          tar -xf blender.tar.xz -C blender --strip-components=1
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
+      - name: Blender dosyalarını oluştur
+        run: blender --background --factory-startup --python-exit-code 1 --python park_blender.py
+      - name: Dosyaları yeniden aç, hareketi denetle ve kısa prova çek
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          blender --background --factory-startup --python-exit-code 1 --python tests/park_test.py -- --preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Park-Blender
+          path: Hazir/
+          if-no-files-found: error
+          retention-days: 7

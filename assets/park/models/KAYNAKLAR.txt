@@ -1,0 +1,187 @@
+80 Binde Devr-i Âlem Parkı | LDraw Parts Library 2026-11 | https://library.ldraw.org/
+Parçalar birleştirildi, renklendirildi, ölçeklendi ve üçgenlere dönüştürüldü.
+Aksesuarların bazıları birkaç parçadan oluşur. Yüz animasyonu ve iskelet Blender sürümüne aittir.
+Geometriyi paylaşırken bu atıfları koruyun. LEGO® ve LDraw™ ilgili sahiplerinin markalarıdır.
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+https://www.ldraw.org/legal-info | https://library.ldraw.org/library/updates/complete.zip
+
+p/1-16chrd.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-16chrd.dat
+p/1-16cyli.dat | Marc Klein [marckl] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-16cyli.dat
+p/1-16cylo.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-16cylo.dat
+p/1-16edge.dat | Marc Klein [marckl] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-16edge.dat
+p/1-16tndis.dat | Massimo Maso [Sirio] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-16tndis.dat
+p/1-4chrd.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4chrd.dat
+p/1-4con10.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4con10.dat
+p/1-4con4.dat | Steve Bliss [sbliss] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4con4.dat
+p/1-4cyli.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4cyli.dat
+p/1-4cylo.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4cylo.dat
+p/1-4cyls.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4cyls.dat
+p/1-4cyls2.dat | Chris Dee [cwdee] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4cyls2.dat
+p/1-4edge.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4edge.dat
+p/1-4ndis.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-4ndis.dat
+p/1-8chrd.dat | Orion Pobursky [OrionP] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8chrd.dat
+p/1-8cyli.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8cyli.dat
+p/1-8cylo.dat | Tim Gould [timgould] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8cylo.dat
+p/1-8edge.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8edge.dat
+p/1-8ndis.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8ndis.dat
+p/1-8sphe.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8sphe.dat
+p/1-8tndis.dat | Massimo Maso [Sirio] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/1-8tndis.dat
+p/13-16cyli.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/13-16cyli.dat
+p/2-4chrd.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4chrd.dat
+p/2-4con10.dat | Michael Heidemann [mikeheide] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4con10.dat
+p/2-4con4.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4con4.dat
+p/2-4cyli.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4cyli.dat
+p/2-4cylo.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4cylo.dat
+p/2-4edge.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4edge.dat
+p/2-4ndis.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4ndis.dat
+p/2-4ring1.dat | Chris Dee [cwdee] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4ring1.dat
+p/2-4ring2.dat | Chris Dee [cwdee] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-4ring2.dat
+p/2-8sphe.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/2-8sphe.dat
+p/3-16cyli.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-16cyli.dat
+p/3-16edge.dat | Donald Sutter [technog] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-16edge.dat
+p/3-4cyli.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-4cyli.dat
+p/3-4cylo.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-4cylo.dat
+p/3-4edge.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-4edge.dat
+p/3-4ndis.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-4ndis.dat
+p/3-4ring1.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-4ring1.dat
+p/3-8chrd.dat | Donald Sutter [technog] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-8chrd.dat
+p/3-8cyli.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-8cyli.dat
+p/3-8cylo.dat | J.C. Tchang [tchang] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-8cylo.dat
+p/3-8edge.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-8edge.dat
+p/3-8ndis.dat | Alex Taylor [anathema] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/3-8ndis.dat
+p/4-4con0.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4con0.dat
+p/4-4con1.dat | Steve Bliss [sbliss] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4con1.dat
+p/4-4con13.dat | Michael Heidemann [mikeheide] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4con13.dat
+p/4-4con3.dat | Niels Karsdorp [nielsk] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4con3.dat
+p/4-4cylc.dat | Alex Taylor [anathema] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4cylc.dat
+p/4-4cyli.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4cyli.dat
+p/4-4cylo.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4cylo.dat
+p/4-4disc.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4disc.dat
+p/4-4edge.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4edge.dat
+p/4-4ndis.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ndis.dat
+p/4-4ring1.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring1.dat
+p/4-4ring16.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring16.dat
+p/4-4ring2.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring2.dat
+p/4-4ring3.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring3.dat
+p/4-4ring4.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring4.dat
+p/4-4ring5.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring5.dat
+p/4-4ring7.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring7.dat
+p/4-4ring8.dat | Steffen [Steffen] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring8.dat
+p/4-4ring9.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/4-4ring9.dat
+p/5-16cyli.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/5-16cyli.dat
+p/5-16edge.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/5-16edge.dat
+p/5-8cyli.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/5-8cyli.dat
+p/5-8edge.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/5-8edge.dat
+p/5-8ring10.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/5-8ring10.dat
+p/5-8ring4.dat | Damien Roux [Darats] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/5-8ring4.dat
+p/7-16cyli.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/7-16cyli.dat
+p/8-8sphe.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/8-8sphe.dat
+p/axl5ho10.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/axl5ho10.dat
+p/axl5hol8.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/axl5hol8.dat
+p/axl5hol9.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/axl5hol9.dat
+p/axlehol2.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/axlehol2.dat
+p/axlehol3.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/axlehol3.dat
+p/axlehole.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/axlehole.dat
+p/box.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box.dat
+p/box2-5.dat | Steffen [Steffen] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box2-5.dat
+p/box2-7.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box2-7.dat
+p/box4.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box4.dat
+p/box4o8a.dat | Steffen [Steffen] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box4o8a.dat
+p/box4t.dat | Tore Eriksson [Tore_Eriksson] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box4t.dat
+p/box5-4a.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box5-4a.dat
+p/box5.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/box5.dat
+p/bump5000.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/bump5000.dat
+p/empty.dat | Steffen [Steffen] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/empty.dat
+p/hipstud.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/hipstud.dat
+p/knob1.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/knob1.dat
+p/rect.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/rect.dat
+p/rect2p.dat | Donald Sutter [technog] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/rect2p.dat
+p/rect3.dat | Mark Kennedy [mkennedy] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/rect3.dat
+p/recte3.dat | Steffen [Steffen] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/recte3.dat
+p/recte4.dat | Steffen [Steffen] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/recte4.dat
+p/stud.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/stud.dat
+p/stud2.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/stud2.dat
+p/stud4.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/stud4.dat
+p/stud4o.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/stud4o.dat
+p/stud4od.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/stud4od.dat
+p/t04o1250.dat | Franklin W. Cain [fwcain] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/t04o1250.dat
+p/t04o3333.dat | Paul Easter [pneaster] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/t04o3333.dat
+p/t04o6250.dat | Paul Easter [pneaster] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/t04o6250.dat
+p/t08o6250.dat | Michael Heidemann [mikeheide] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/t08o6250.dat
+p/t16o6250.dat | Michael Heidemann [mikeheide] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/t16o6250.dat
+p/tri3a4.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/p/tri3a4.dat
+parts/13750.dat | Lisa Winter [LisaWinter] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/13750.dat
+parts/18854.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/18854.dat
+parts/3005pf3.dat | Bertrand Lequy [Berth] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3005pf3.dat
+parts/30089b.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30089b.dat
+parts/30152ap01.dat | Gerald Lasser [GeraldLasser] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30152ap01.dat
+parts/30158a.dat | Andy Westrate [westrate] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30158a.dat
+parts/30158b.dat | Andy Westrate [westrate] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30158b.dat
+parts/30158c01.dat | Mark Chittenden [mdublade] | Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30158c01.dat
+parts/30158d.dat | Andy Westrate [westrate] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30158d.dat
+parts/30162.dat | Paul Easter [pneaster] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/30162.dat
+parts/3024.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3024.dat
+parts/3068b.dat | Takeshi Takahashi [RainbowDolphin] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3068b.dat
+parts/3068bpza.dat | Chris Böhnke [KnightOfTarenta] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3068bpza.dat
+parts/3069b.dat | Santeri Piippo [arezey] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3069b.dat
+parts/3069bp0t.dat | Fredrik Hareide [fhareide] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3069bp0t.dat
+parts/35660p01.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/35660p01.dat
+parts/3626c.dat | J.C. Tchang [tchang] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3626c.dat
+parts/3626cp76.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3626cp76.dat
+parts/3626cp7b.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3626cp7b.dat
+parts/3626cp8a.dat | Howard Lande [HowardLande] | Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3626cp8a.dat
+parts/3626cp8d.dat | Christophe Mitillo [Christophe_Mitillo] | Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3626cp8d.dat
+parts/3626cp8q.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3626cp8q.dat
+parts/3815b.dat | Nils Schmidt [BlackBrick89] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3815b.dat
+parts/3816c.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3816c.dat
+parts/3817c.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3817c.dat
+parts/3818.dat | Chris Dee [cwdee] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3818.dat
+parts/3819.dat | Chris Dee [cwdee] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3819.dat
+parts/3820.dat | Orion Pobursky [OrionP] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3820.dat
+parts/3886.dat | Lisa Winter [LisaWinter] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3886.dat
+parts/3959.dat | James Jessiman | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/3959.dat
+parts/87990.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/87990.dat
+parts/87994.dat | Chris Dee [cwdee] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/87994.dat
+parts/93091p01.dat | Takeshi Takahashi [RainbowDolphin] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/93091p01.dat
+parts/95225.dat | Lisa Winter [LisaWinter] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/95225.dat
+parts/973p0n.dat | Evert-Jan Boer [ejboer] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/973p0n.dat
+parts/973p1u.dat | Damien Roux [Darats] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/973p1u.dat
+parts/973p7z.dat | Takeshi Takahashi [RainbowDolphin] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/973p7z.dat
+parts/973pcf.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/973pcf.dat
+parts/973phh.dat | Evert-Jan Boer [ejboer] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/973phh.dat
+parts/98138.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/98138.dat
+parts/s/18854s01.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/18854s01.dat
+parts/s/3005s01.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3005s01.dat
+parts/s/30152as01.dat | Michael Heidemann [mikeheide] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/30152as01.dat
+parts/s/30152as02.dat | Gerald Lasser [GeraldLasser] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/30152as02.dat
+parts/s/3024s01.dat | Tore Eriksson [Tore_Eriksson] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3024s01.dat
+parts/s/3068bs01.dat | Willy Tschager [Holly-Wood] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3068bs01.dat
+parts/s/3069bs01.dat | Santeri Piippo [arezey] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3069bs01.dat
+parts/s/35660s01.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/35660s01.dat
+parts/s/35660s02.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/35660s02.dat
+parts/s/35660s03.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/35660s03.dat
+parts/s/35660s04.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/35660s04.dat
+parts/s/3626cp7bs01.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3626cp7bs01.dat
+parts/s/3626cp7bs02.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3626cp7bs02.dat
+parts/s/3626cs01.dat | J.C. Tchang [tchang] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3626cs01.dat
+parts/s/3626cs02.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3626cs02.dat
+parts/s/3626p8as01.dat | Howard Lande [HowardLande] | Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3626p8as01.dat
+parts/s/3815bs01.dat | Nils Schmidt [BlackBrick89] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3815bs01.dat
+parts/s/3815bs02.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3815bs02.dat
+parts/s/3817cs01.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3817cs01.dat
+parts/s/3817cs02.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3817cs02.dat
+parts/s/3817cs03.dat | Max Martin Richter [MMR1988] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3817cs03.dat
+parts/s/3818s01.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3818s01.dat
+parts/s/3818s02.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3818s02.dat
+parts/s/3818s03.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3818s03.dat
+parts/s/3818s04.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/3818s04.dat
+parts/s/87990s01.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/87990s01.dat
+parts/s/87990s02.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/87990s02.dat
+parts/s/87990s03.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/87990s03.dat
+parts/s/93091s01.dat | Takeshi Takahashi [RainbowDolphin] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/93091s01.dat
+parts/s/93091s02.dat | Takeshi Takahashi [RainbowDolphin] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/93091s02.dat
+parts/s/973pcfs01.dat | Philippe Hurbain [Philo] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/973pcfs01.dat
+parts/s/973s01.dat | Steve Bliss [sbliss] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/973s01.dat
+parts/s/98138s01.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/98138s01.dat
+parts/s/98138s02.dat | Magnus Forsberg [MagFors] | Licensed under CC BY 4.0 : see CAreadme.txt | https://library.ldraw.org/library/official/parts/s/98138s02.dat
