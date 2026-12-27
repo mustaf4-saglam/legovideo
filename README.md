@@ -1,8 +1,12 @@
 # AI LEGO Animation Studio — Environment
 
-Blender Python API ile LDraw modellerini yüklemek, sahneyi yönetmek ve render almak için üretim altyapısı. Örnek çıktı, resmî `3001.dat` parçasıyla yapılan teknik bir dönüş testidir. Senaryo ve LLM entegrasyonu kapsam dışıdır.
+Blender Python API ile resmî LDraw parçalarından sahne ve karakter oluşturma, hareket, Türkçe seslendirme, ağız eşleme ve MP4 üretimi.
 
-[Test videosu](output/videos/technical_smoke_test.mp4) · [Test ölçümleri](output/videos/technical_smoke_test.json) · [Kurulum raporu](docs/SETUP_REPORT.md) · [Sahne API’si](docs/SCENE_CONTROL_API.md)
+[![Deniz karakterinin önizlemesi](output/characters/studio_demo.png)](output/characters/studio_demo.mp4)
+
+[Sesli karakter demosu](output/characters/studio_demo.mp4) · [Karakter ve ses kılavuzu](docs/CHARACTER.md) · [Tuğla testi](output/videos/technical_smoke_test.mp4) · [Kurulum raporu](docs/SETUP_REPORT.md) · [Sahne API’si](docs/SCENE_CONTROL_API.md)
+
+`output/characters/studio_character.blend` temiz bir iskelet, kamera ve ışıklarla açılır. `studio_demo.blend` içinde yürüyüş, el sallama, yüz hareketleri ve paketlenmiş Türkçe ses kaydı bulunur. Bu iki dosya yerel olarak üretilir. Üzerinde çalışacağınız dosyayı önce **Farklı Kaydet** ile `scenes/projects/` içine kopyalayın.
 
 ## Hızlı başlatma
 
@@ -11,6 +15,7 @@ Proje dizininden:
 ```bash
 python3 run_tests.py control formats leocad render
 python3 run_tests.py smoke
+python3 run_tests.py character demo
 ```
 
 `run_tests.py` her testi ayrı bir Blender sürecinde, boş bir test sahnesinde çalıştırır. Betik hatasında sıfırdan farklı çıkış koduyla durur. Komutlara bir veya daha fazla test adı verilebilir:
@@ -20,9 +25,11 @@ python3 run_tests.py smoke
 | `control` | Nesneler, parent ilişkileri, kamera, ışık, keyframe ekleme/silme, ara kareler ve hatalı girdiler |
 | `formats` | `.ldr`, alt modelli `.mpd`, `.dat` ve sentetik `.io` kapsayıcısı; renk, boyut, mesh paylaşımı, Geometry Nodes, eksik önbellek, farklı ölçekler ve shape key |
 | `leocad` | LeoCAD’in ürettiği yeni OBJ/MTL dosyalarını Blender’da açar ve doğrudan LDraw aktarımıyla karşılaştırır. LeoCAD için grafik oturumu gerekir. |
-| `render` | Önizleme ve final ayarları, taklit edilen GPU hatasından sonra CPU ile render, kare sayısı, ses akışı ve hatada önceki çıktının korunması |
+| `render` | Önizleme, karakter ve final ayarları, taklit edilen GPU hatasından sonra CPU ile render, kare sayısı, ses akışı ve hatada önceki çıktının korunması |
 | `smoke` | 72 karede açı, kadraj ve zemin teması; Cycles CPU ile sessiz 320×180, 24 fps MP4; FFprobe ve FFmpeg ile doğrulama |
 | `gpu` | İsteğe bağlı `python3 run_tests.py gpu`: tek kare Cycles GPU testi. CPU’ya dönülürse GPU testi başarısız sayılır. |
+| `character` | İki bağımsız iskelet, yedi hareket, dört ifade, dört konuşma şekli, Türkçe ses ve WAV eşleme |
+| `demo` | Üç saniyelik sesli karakter testi. `output/characters/` altındaki iki `.blend`, WAV, PNG, MP4 ve JSON dosyalarını yeniler. |
 
 `smoke` başarılı olduğunda `output/videos/technical_smoke_test.mp4` ve yanındaki JSON yenilenir. Çıktı doğrulanmadan mevcut MP4 değiştirilmez. `gpu` testi [önizleme karesini](output/previews/gpu_probe.png) yalnızca GPU’da render tamamlanırsa yeniler.
 
@@ -39,9 +46,10 @@ Araçlar taşınırsa `runtime_root` değerini güncelleyin veya yalnızca ilgil
 - **LDraw resmi kütüphanesi 2026-11** — Blender ve LeoCAD tarafından ortak kullanılır.
 - **LeoCAD 26.09** — LDraw/MPD modelleme ve OBJ/MTL aktarımı.
 - **FFmpeg 9.0.3** — H.264 MP4 çıktısını doğrulamak için.
+- **eSpeak NG 1.52.0** — yerel Türkçe ses ve fonem zamanları. Kendi 16 bit PCM WAV kaydınızı da kullanabilirsiniz.
 - **Git 2.56.1** — proje deposu.
 
-Blender’ın EEVEE yolunda sürücü çökmesi gözlendi. Varsayılan motor Cycles, varsayılan aygıt CPU’dur. Önizleme ve final çözünürlüğü, örnek sayısı ve gürültü giderme ayarları `config/settings.json` içindedir.
+Varsayılan motor Cycles, varsayılan aygıt CPU’dur. Bu makinede EEVEE sürücü çökmesi, çok kareli OptiX karakter testinde CUDA hatası görüldü. Kalite profilleri ve ses ayarları `config/settings.json` içindedir.
 
 ## Sahne kontrol API’si
 
@@ -77,14 +85,15 @@ Kurulum, kaynaklar, lisanslar, test sonuçları ve bilinen kısıtlar [`docs/SET
 ```text
 assets/{characters,environments,props,ldraw,materials,audio}/
 scenes/{templates,projects}/
-scripts/{scene_manager,character_controller,animation_controller,camera_controller,
-         lighting_controller,asset_manager,render_manager,ai_scene_api,settings}.py
+scripts/{scene_manager,character_controller,character_rig,motion_controller,speech,_espeak,
+         animation_controller,camera_controller,lighting_controller,asset_manager,
+         render_manager,ai_scene_api,settings}.py
 config/settings.json
-output/{previews,frames,videos}/
+output/{previews,frames,videos,characters}/
 tests/{fixtures,technical_smoke_test.py,import_formats_test.py,control_api_test.py,
-       leocad_test.py,render_output_test.py,gpu_render_probe.py}
+       leocad_test.py,render_output_test.py,gpu_render_probe.py,character_test.py,character_demo.py}
 run_tests.py
-docs/{SETUP_REPORT.md,SCENE_CONTROL_API.md}
+docs/{SETUP_REPORT.md,SCENE_CONTROL_API.md,CHARACTER.md}
 ```
 
 ## Lisans ve marka notu

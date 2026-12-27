@@ -1,0 +1,39 @@
+{
+  "blender_version": "5.3.1",
+  "python_version": "3.13.13",
+  "importer": "ldr_tools_blender 0.5.3",
+  "ldraw_part": "3001.dat (official 2x4 brick, color code 4)",
+  "imported_objects": 2,
+  "mesh_objects": 1,
+  "mesh_vertices": 728,
+  "frame_range": [
+    1,
+    72
+  ],
+  "fps": 24,
+  "resolution": [
+    320,
+    180
+  ],
+  "video_codec": "H264",
+  "audio_codec": "NONE",
+  "duration_seconds": 3.0,
+  "camera_checks": "passed at all 72 frames",
+  "ground_contact_checks": "passed at all 72 frames",
+  "rotation_checks": "5 degrees per frame, all 72 frames",
+  "video_check": "ffprobe H.264 stream and full FFmpeg decode passed",
+  "render_engine": "CYCLES",
+  "device": "CPU",
+  "render_and_verify_seconds": 61.74,
+  "blender_peak_rss_mib": 494.1,
+  "output": "/home/mustafa/lego-animation-studio/output/videos/technical_smoke_test.mp4",
+  "output_bytes": 63762,
+  "scene_validation": {
+    "scene": "StudioTest",
+    "objects": 7,
+    "frame_start": 1,
+    "frame_end": 72,
+    "camera": "TestCamera",
+    "valid": true
+  }
+}

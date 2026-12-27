@@ -1,0 +1,9 @@
+0 FILE technical_brick.mpd
+0 Test nested submodel and inherited red colour
+0 Name: technical_brick.mpd
+1 4 0 0 0 1 0 0 0 1 0 0 0 1 nested.ldr
+0 FILE nested.ldr
+0 Single brick submodel
+0 Name: nested.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat
+0 NOFILE
